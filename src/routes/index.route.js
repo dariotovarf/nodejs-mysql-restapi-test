@@ -1,9 +1,8 @@
 import { Router } from "express";
+import {indexRoutes} from "../controllers/index.controller.js";
 
 const router = Router();
 
-router.get("/", (req, res) => {
-  res.send("Welcome to the API");
-});
+router.use(indexRoutes);
 
 export default router;

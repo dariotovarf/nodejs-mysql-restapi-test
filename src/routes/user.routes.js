@@ -1,5 +1,4 @@
 import { Router } from "express";
-import pool from "../db.js"; // Import the database connection pool
 import {
   getAllUsers,
   getUserById,
